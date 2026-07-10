@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+*.safetensors
+*.bin
+*.pt
